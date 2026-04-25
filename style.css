@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background: whitesmoke;
+    text-align: center;
+}
+
+/* Heading */
+h2 {
+    margin: 20px;
+    color: black;
+}
+
+/* Container */
+.container {
+    background: white;
+    width: 320px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid lightgray;
+}
+
+/* Inputs */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+
+/* Button */
+input[type="submit"] {
+    background: royalblue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+input[type="submit"]:hover {
+    background: mediumblue;
+}
+
+/* Table */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Table Header */
+th {
+    background: steelblue;
+    color: white;
+    padding: 12px;
+}
+
+/* Table Data */
+td {
+    padding: 10px;
+    border-bottom: 1px solid lightgray;
+}
+
+/* Row Hover */
+tr:hover {
+    background: whitesmoke;
+}
+
+/* Links */
+td a {
+    padding: 6px 10px;
+    text-decoration: none;
+    color: white;
+    border-radius: 4px;
+}
+
+/* Edit Button */
+td a[href*="update.jsp"] {
+    background: seagreen;
+}
+
+/* Edit Hover */
+td a[href*="update.jsp"]:hover {
+    background: green;
+}
+
+/* Delete Hover */
+td a[href*="DeleteServlet"]:hover {
+    background: darkred;
+}
+td a[href*="DeleteServlet"] {
+    background: red;
+    color: white;
+}
+
+/* Bottom Link */
+a:last-child {
+    display: inline-block;
+    margin-top: 15px;
+    color: royalblue;
+}
